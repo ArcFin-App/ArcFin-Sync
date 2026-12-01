@@ -2682,6 +2682,10 @@
           "title": "Browse"
         },
         {
+          "value": "arcs",
+          "title": "Arcs"
+        },
+        {
           "value": "stats",
           "title": "Stats"
         },
