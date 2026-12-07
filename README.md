@@ -78,7 +78,7 @@ Output goes to `bin/Debug/net10.0/Jellyfin.Plugin.ArcfinSync.dll`. Tests are in 
 
 ## Related
 
-- [Arcfin](https://git.psmattas.com/ArcFin/ArcFin): the client app this plugin serves.
+- [Arcfin](https://git.psmattas.com/ArcFin/ArcFin): the client app this plugin serves. Get it on the [App Store](https://apps.apple.com/us/app/arcfin/id6813273961) for iPhone, iPad, Mac, Apple TV and Apple Watch.
 
 ## License
 
