@@ -1164,6 +1164,45 @@
       ]
     },
     {
+      "key": "musicShowsMadeForYou",
+      "type": "bool",
+      "scope": "synced",
+      "group": "music",
+      "title": "Made for You",
+      "default": "true",
+      "platforms": [
+        "iOS",
+        "macOS",
+        "tvOS"
+      ]
+    },
+    {
+      "key": "musicShowsRecentlyPlayed",
+      "type": "bool",
+      "scope": "synced",
+      "group": "music",
+      "title": "Recently Played",
+      "default": "true",
+      "platforms": [
+        "iOS",
+        "macOS",
+        "tvOS"
+      ]
+    },
+    {
+      "key": "musicShowsMostPlayed",
+      "type": "bool",
+      "scope": "synced",
+      "group": "music",
+      "title": "Most Played",
+      "default": "true",
+      "platforms": [
+        "iOS",
+        "macOS",
+        "tvOS"
+      ]
+    },
+    {
       "key": "musicStreamQuality",
       "type": "string",
       "scope": "synced",

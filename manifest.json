@@ -9,6 +9,14 @@
     "imageUrl": "https://git.psmattas.com/ArcFin/Arcfin-Sync/media/branch/main/icon.png",
     "versions": [
       {
+        "version": "0.8.1.0",
+        "changelog": "Settings catalogue: Arcfin 0.6.0's music library rows, Made for You, Recently Played and Most Played, which administrators can set defaults for and lock. Arcs is listed as a tab Arcfin can open to.",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://git.psmattas.com/ArcFin/Arcfin-Sync/releases/download/v0.8.1/arcfin-sync-0.8.1.0.zip",
+        "checksum": "d77d351d7faf0e9eadc93b58a018797e",
+        "timestamp": "2026-12-12T17:24:55Z"
+      },
+      {
         "version": "0.8.0.0",
         "changelog": "Arcs: short scenes from the server's films and episodes, picked for each person and played in a vertical feed in Arcfin on iPhone and iPad. Clips start at chapters, at cold opens, or at scene changes the Arcs scene index finds, skipping intros and credits, and are spoiler-safe by default. Recommendations learn from watch history, likes, watch time and favourites. Dialogue search, moods and reactions, best scenes for a title, friend codes for sending scenes to each other, request trailers through Seerr (which people or the administrator can turn off), personal stats and a clip of the day. Clips stream as HLS, made with Jellyfin's ffmpeg on the NVIDIA GPU (with HDR tone mapping) when Jellyfin uses NVENC, and on the CPU otherwise. The scene index decodes keyframes only, on the GPU too, with a setting for how many titles it scans at once. Off until an administrator turns it on, on the new Arcs tab.",
         "targetAbi": "12.1.0.0",
